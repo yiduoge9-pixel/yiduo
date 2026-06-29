@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Miscommunication Machine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="landing-mode">
+  <div class="background-noise" aria-hidden="true"></div>
+
+  <main class="app">
+    <header class="hero">
+      <div class="bubble-icon left" aria-hidden="true">•••</div>
+
+      <div class="hero-center">
+        <div class="top-case-link">
+          <button class="mini-btn" data-action="open-case-study">View Case Study →</button>
+        </div>
+
+        <div class="project-tags" aria-label="Project keywords">
+          <span class="tag-pill">Interactive Communication</span>
+          <span class="tag-pill">Multilingual Misreading</span>
+        </div>
+
+        <h1>The Miscommunication Machine</h1>
+
+        <p class="hero-hook">
+          “I'm fine.” does not always mean fine.
+        </p>
+
+        <p class="subtitle">
+          A multilingual interactive project exploring how digital messages lose emotional and cultural meaning.
+        </p>
+
+        <div class="hero-misread-card" aria-label="Misreading preview">
+          <div class="hero-chat-line user">
+            <strong>You</strong>
+            <span>I'm fine.</span>
+          </div>
+
+          <div class="hero-machine-result simplified">
+            <div>
+              <strong>Machine reads</strong>
+              <span>Cold / distant / secretly upset</span>
+            </div>
+
+            <div>
+              <strong>Hidden meaning</strong>
+              <span>I'm tired, but I still care.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-actions primary-actions">
+          <button class="btn" data-action="enter-experience" aria-controls="experienceSection">
+            Enter the Machine →
+          </button>
+        </div>
+
+        <p class="hero-footnote">
+          A creative communication experiment about misreading across platforms, relationships and languages.
+        </p>
+      </div>
+
+      <div class="bubble-icon right" aria-hidden="true">!</div>
+    </header>
+
+    <section class="layout experience-section" id="experienceSection">
+      <aside class="steps" aria-label="Project steps">
+        <button class="step active" data-step="1" aria-current="step">
+          <span>1</span>
+          Flow
+        </button>
+
+        <button class="step" data-step="2" aria-disabled="true">
+          <span>2</span>
+          Input
+        </button>
+
+        <button class="step" data-step="3" aria-disabled="true">
+          <span>3</span>
+          Context
+        </button>
+
+        <button class="step" data-step="4" aria-disabled="true">
+          <span>4</span>
+          Intention
+        </button>
+
+        <button class="step" data-step="5" aria-disabled="true">
+          <span>5</span>
+          Misread
+        </button>
+
+        <button class="step" data-step="6" aria-disabled="true">
+          <span>6</span>
+          Compare
+        </button>
+
+        <button class="step" data-step="7" aria-disabled="true">
+          <span>7</span>
+          Repair
+        </button>
+
+        <button class="step" data-step="8" aria-disabled="true">
+          <span>8</span>
+          Receipt
+        </button>
+      </aside>
+
+      <section class="screen" aria-label="Interactive project screen">
+        <div
+          class="progress-bar"
+          role="progressbar"
+          aria-label="Progress through the experience"
+          aria-valuemin="1"
+          aria-valuemax="8"
+          aria-valuenow="1">
+          <div id="progressFill"></div>
+        </div>
+
+        <div id="content"></div>
+      </section>
+    </section>
+  </main>
+
+  <div class="modal hidden" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+    <div class="modal-backdrop" data-action="close-about"></div>
+
+    <div class="modal-card">
+      <button class="modal-close" data-action="close-about" aria-label="Close about modal">×</button>
+
+      <div class="modal-kicker">Project Statement</div>
+
+      <h2 id="aboutTitle">About this project</h2>
+
+      <p>
+        This project explores how short digital messages lose emotional and cultural context.
+      </p>
+
+      <p>
+        Users input a message, choose a context, reveal a possible misreading, repair the meaning and receive a final communication receipt.
+      </p>
+
+      <p>
+        The score is not scientific. It is a design device that makes invisible communication gaps easier to see.
+      </p>
+
+      <div class="modal-note">
+        <strong>Portfolio framing:</strong>
+        Interactive communication / multilingual misreading / creative coding / user-centred revision.
+      </div>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="caseStudyModal" role="dialog" aria-modal="true" aria-labelledby="caseStudyTitle">
+    <div class="modal-backdrop" data-action="close-case-study"></div>
+
+    <div class="modal-card wide">
+      <button class="modal-close" data-action="close-case-study" aria-label="Close case study modal">×</button>
+
+      <div class="modal-kicker">Portfolio Case Study</div>
+
+      <h2 id="caseStudyTitle">The Miscommunication Machine</h2>
+
+      <p class="case-intro">
+        A creative coding project that turns everyday digital misreading into an interactive communication journey.
+      </p>
+
+      <div class="case-study-grid compact-case-grid">
+        <div class="case-card">
+          <h3>Creative Question</h3>
+          <p>
+            How can interactive design make invisible digital misreading visible?
+          </p>
+        </div>
+
+        <div class="case-card red">
+          <h3>My Role</h3>
+          <p>
+            Concept, interface design, HTML/CSS/JS, interaction rules and multilingual writing.
+          </p>
+        </div>
+
+        <div class="case-card">
+          <h3>Outcome</h3>
+          <p>
+            A communication experience where users write, misread, repair and download a final receipt.
+          </p>
+        </div>
+      </div>
+
+      <div class="process-list">
+        <h3>Design Process</h3>
+
+        <ol>
+          <li>
+            <strong>Concept:</strong>
+            I started from the phrase “I'm fine” and explored how short messages force readers to guess emotional intention.
+          </li>
+
+          <li>
+            <strong>Interaction:</strong>
+            I designed an 8-step journey from message input to context, intention, misreading, repair and receipt.
+          </li>
+
+          <li>
+            <strong>Multilingual Layer:</strong>
+            I added Chinese-English and Chinese-Cantonese paths to show how tone, rhythm and cultural meaning shift across languages.
+          </li>
+        </ol>
+      </div>
+
+      <div class="testing-results">
+        <h3>Prototype Testing Plan</h3>
+
+        <div class="mini-stat-grid">
+          <div>
+            <strong>5</strong>
+            <span>bilingual users</span>
+          </div>
+
+          <div>
+            <strong>3</strong>
+            <span>feedback questions</span>
+          </div>
+
+          <div>
+            <strong>Receipt</strong>
+            <span>final artifact</span>
+          </div>
+        </div>
+
+        <p>
+          The next testing stage will ask bilingual users to complete the friend conversation and Chinese-Cantonese paths, then identify which step makes the communication gap most visible.
+        </p>
+      </div>
+
+      <div class="testing-results learning-results">
+        <h3>What I Learned</h3>
+
+        <p>
+          I learned that creative communication is not only about sending a clear message. It is also about designing situations where meaning can be questioned, repaired and reinterpreted.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
